@@ -1,7 +1,7 @@
 top_performers = {"HD": 10, "D": 13}
 remaining = {"C": 23, "P": 40, "F": 9}
 
-print(f"There are {top_performers["HD"]} HD students and {top_performers["D"]} D students")
+print(f"There are {top_performers['HD']} HD students and {top_performers["D"]} D students")
 print(f"There are {remaining['C']} C students, {remaining['P']} P students and {remaining['F']} F students")
 
 num_top = 0

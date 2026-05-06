@@ -1,5 +1,5 @@
-def celsius_to_fahrenheit(celsius):
-    return celsius * 9/5 + 32
+def celsius_to_fahrenheit(celsius): # the def is a function, in this instance it converts celsius to fahrenheit
+    return celsius * 9/5 + 32 
 
 
 def fahrenheit_to_celsius(fahrenheit):
@@ -34,3 +34,5 @@ try:
 
 except ValueError as e:
     print("[An error occured] ", e) 
+
+
